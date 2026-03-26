@@ -7,7 +7,7 @@ import os
 app = FastAPI()
 
 # Groq Anahtarını güvenli bir yerden alacağız
-GROQ_API_KEY = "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"
+GROQ_API_KEY = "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"
 URL = "https://api.groq.com/openai/v1/chat/completions"
 
 sessions: Dict[str, List[Dict]] = {}
